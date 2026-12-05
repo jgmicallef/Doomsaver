@@ -1,0 +1,31 @@
+#include <windows.h>
+
+// Lowest-numbered icon group is what Explorer shows for the .scr
+1 ICON "DoomSaver.ico"
+
+// Name shown in the Screen Saver Settings dropdown (string ID 1)
+STRINGTABLE
+BEGIN
+    1 "Doom"
+END
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Doom Screensaver"
+            VALUE "ProductName", "DoomSaver"
+            VALUE "FileVersion", "1.0.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
